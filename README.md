@@ -6,11 +6,10 @@ Install the macOS menu bar timer and its CLI together.
 
 ```sh
 brew install --cask nwiizo/tap/poppo
-open -a Poppo
-poppo --version
+open /Applications/Poppo.app
 ```
 
-See the [installation guide](https://github.com/nwiizo/poppo#install) for the first launch, login settings and the optional Codex skill.
+Wait for the bird in the menu bar, then run `poppo --version`. The app and CLI share an executable. This build is ad hoc signed and has no Apple notarization. If macOS blocks it, see [First launch](https://github.com/nwiizo/poppo#first-launch) or the [Japanese guide](https://github.com/nwiizo/poppo/blob/main/README_ja.md).
 
 ## cctx
 

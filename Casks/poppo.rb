@@ -11,4 +11,11 @@ cask "poppo" do
 
   app "Poppo.app"
   binary "#{appdir}/Poppo.app/Contents/MacOS/poppo"
+
+  caveats <<~EOS
+    Open #{appdir}/Poppo.app before running poppo --version.
+    The app and CLI share an executable. Apple has not notarized this build,
+    so macOS may block both on first launch. For verification and next steps,
+    see https://github.com/nwiizo/poppo#first-launch
+  EOS
 end
