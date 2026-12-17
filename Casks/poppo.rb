@@ -7,7 +7,7 @@ cask "poppo" do
   desc "Menu bar Pomodoro timer with a CLI and Rex agent activity history"
   homepage "https://github.com/nwiizo/poppo"
 
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "Poppo.app"
   binary "#{appdir}/Poppo.app/Contents/MacOS/poppo"
