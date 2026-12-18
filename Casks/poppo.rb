@@ -1,12 +1,13 @@
 cask "poppo" do
-  version "0.1.1"
-  sha256 "2eacd543a1ccc1aef324de9a6116d2ead16344b1ac6026882b3d82b6053e16b7"
+  version "0.1.2"
+  sha256 "919e98a955a9439ddaa5471e8329bc075f7ae80ec62a00e917483c8f4c2d9fec"
 
   url "https://github.com/nwiizo/poppo/releases/download/v#{version}/Poppo-macOS-universal.zip"
   name "Poppo"
   desc "Menu bar Pomodoro timer with a CLI and Rex agent activity history"
   homepage "https://github.com/nwiizo/poppo"
 
+  auto_updates true
   depends_on macos: :monterey
 
   app "Poppo.app"
