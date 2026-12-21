@@ -1,6 +1,6 @@
 cask "poppo" do
-  version "0.1.3"
-  sha256 "ac902b8d4e6a825a0ab5e510148e3877869bacb57236ea44a1f43028a9b034b3"
+  version "0.1.4"
+  sha256 "d6b81d180d5969374264c056fa624ffb98ea8c0b4ab08ca028e9108df2e1b1ce"
 
   url "https://github.com/nwiizo/poppo/releases/download/v#{version}/Poppo-macOS-universal.zip"
   name "Poppo"
